@@ -1,8 +1,8 @@
 """
 Configuration settings for the AI Agent and Inference Server
-"""
-import os
-from dataclasses import dataclass
+"""https://github.com/Harshal-SL
+import oshttps://github.com/its-monishhh
+from dataclasses import dataclasshttps://github.com/Kishanmc
 from typing import Optional
 
 
